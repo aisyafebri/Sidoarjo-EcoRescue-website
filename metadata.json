@@ -1,0 +1,6 @@
+{
+  "name": "Sidoarjo EcoRescue",
+  "description": "Platform digital terpadu untuk pengelolaan sampah dan pemantauan banjir Kabupaten Sidoarjo, Jawa Timur.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
